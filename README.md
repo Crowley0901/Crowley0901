@@ -6,11 +6,13 @@ I am a technology professional with experience in a regulated medical technology
 ## Selected projects
 | Project | Problem | Technology | Status |
 | --- | --- | --- | --- |
-| [DataFlow](https://github.com/Crowley0901/DataFlow) | Data quality, cleaning and audit exports | Python, Pandas, Streamlit, Plotly | Public repository |
-| [Enterprise Manager](https://github.com/Crowley0901/EnterpriseManager) | Sales and transactional inventory | FastAPI, SQLite, JavaScript | Public repository |
-| [SmartDesk](https://github.com/Crowley0901/SmartDesk) | Support triage and knowledge-base retrieval | FastAPI, scikit-learn, SQLite | Public repository |
+| [DataFlow](https://github.com/Crowley0901/DataFlow) | Data quality, cleaning and audit exports | Python, Pandas, Streamlit, Plotly | [10 tests passed](https://github.com/Crowley0901/DataFlow/actions) |
+| [Enterprise Manager](https://github.com/Crowley0901/EnterpriseManager) | Sales and transactional inventory | FastAPI, SQLite, JavaScript | [9 API + 2 browser tests passed](https://github.com/Crowley0901/EnterpriseManager/actions/runs/50920681435) |
+| [SmartDesk](https://github.com/Crowley0901/SmartDesk) | Support triage and knowledge-base retrieval | FastAPI, scikit-learn, SQLite | [11 API/NLP + 2 browser tests passed](https://github.com/Crowley0901/SmartDesk/actions/runs/50920377604) |
 
 These are AI-assisted educational portfolio projects. I use them to deepen my understanding of application architecture, data handling, debugging and test-driven development.
+
+**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. Live demos are pending deployment.
 
 ## Technical background
 - Data workflows: advanced Excel, Power Query and Power Pivot
