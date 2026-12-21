@@ -1,6 +1,8 @@
 # Anthony Solano Araya
 Software development · Data automation · IT solutions | Costa Rica
 
+[LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/)
+
 I am a technology professional with experience in a regulated medical technology environment, operational reporting and prior software development. My current portfolio focuses on practical business workflows, documented architecture and automated tests.
 
 ## Selected projects
