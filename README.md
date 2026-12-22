@@ -1,7 +1,7 @@
 # Anthony Solano Araya
 Software development · Data automation · IT solutions | Costa Rica
 
-[LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/)
+[LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/) · [Portfolio](https://crowley0901.github.io/)
 
 I am a technology professional with experience in a regulated medical technology environment, operational reporting and prior software development. My current portfolio focuses on practical business workflows, documented architecture and automated tests.
 
@@ -14,7 +14,7 @@ I am a technology professional with experience in a regulated medical technology
 
 These are AI-assisted educational portfolio projects. I use them to deepen my understanding of application architecture, data handling, debugging and test-driven development.
 
-**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. Live demos are pending deployment.
+**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. [DataFlow is live](https://dataflow-8vegbzynsmcexdzukkvqr4.streamlit.app). Enterprise Manager and SmartDesk demos are pending deployment.
 
 ## Technical background
 - Data workflows: advanced Excel, Power Query and Power Pivot
