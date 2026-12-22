@@ -14,7 +14,7 @@ I am a technology professional with experience in a regulated medical technology
 
 These are AI-assisted educational portfolio projects. I use them to deepen my understanding of application architecture, data handling, debugging and test-driven development.
 
-**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. [DataFlow is live](https://dataflow-8vegbzynsmcexdzukkvqr4.streamlit.app). [Enterprise Manager is live](https://enterprisemanager.onrender.com). SmartDesk demo is pending deployment.
+**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. [DataFlow is live](https://dataflow-8vegbzynsmcexdzukkvqr4.streamlit.app). [Enterprise Manager is live](https://enterprisemanager.onrender.com). [SmartDesk is live](https://smartdesk-f25s.onrender.com).
 
 ## Technical background
 - Data workflows: advanced Excel, Power Query and Power Pivot
