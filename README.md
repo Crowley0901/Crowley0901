@@ -23,7 +23,7 @@ These are AI-assisted educational portfolio projects. I use them to deepen my un
 - English: advanced · Spanish: native
 
 ## Experience
-- Align Technology — CAD Designer, June 2023–October 2026
-- Casa Bella — Restaurant administration and technology workflows, October–December 2026
-- Immerso — Interactive 360 experience development, 2021
+- Align Technology — CAD Designer, June 2023
+- Casa Bella — Restaurant administration and technology workflows, October 2026
+- Immerso — Interactive 360 experience development, September 2020
 - Kareya — Software development, December 2020
