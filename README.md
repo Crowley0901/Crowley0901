@@ -25,7 +25,15 @@ Expanding the original inventory demo into a branch-aware operations system: aut
 
 **[DataFlow 2.0 — Pipeline Workbench](https://github.com/Crowley0901/DataFlow/pull/1)** · active alpha development
 
-A local, declarative ETL engine with CSV/XLSX/read-only SQLite adapters, typed validation contracts, quarantine, quality gates, checksummed artifacts, run history and offline reports. [Architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · **28 automated tests and a verified sample run** in [GitHub Actions](https://github.com/Crowley0901/DataFlow/actions/runs/51396573963). The original Streamlit demo is unchanged.
+A local, declarative ETL engine with CSV/XLSX/read-only SQLite adapters, typed validation contracts, quarantine, quality gates, checksummed artifacts, run history and offline reports. [Architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · Alpha.2 adds a transactional, quality-gated SQLite destination with replay protection. **37 automated tests plus sample publication/replay checks** passed in [GitHub Actions](https://github.com/Crowley0901/DataFlow/actions/runs/51399184461). The original Streamlit demo is unchanged.
+
+**[SmartDesk 2.0 — Service Operations](https://github.com/Crowley0901/SmartDesk/pull/1)** · active alpha development
+
+Bilingual local support triage, incident state machine, agent handoffs, SLA deadlines and read-time escalation, optimistic concurrency and auditable human decisions. [Architecture and local setup](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2) · **23 API/NLP tests and 2 browser workflows** passed in [GitHub Actions](https://github.com/Crowley0901/SmartDesk/actions/runs/51398704746). [Verified interface screenshots](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2/docs/screenshots). This local alpha requires real authentication before public deployment.
+
+The current v2 milestones have **104 passing automated tests** across these three separate verified runs (42 + 37 + 25). They remain development branches; the v1 demos above are still the publicly deployed versions.
+
+[Technical project review and hands-on learning guide](docs/PROJECT_REVIEW_GUIDE.md)
 
 ## Engineering focus
 
