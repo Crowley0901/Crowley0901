@@ -1,29 +1,41 @@
 # Anthony Solano Araya
-Software development · Data automation · IT solutions | Costa Rica
 
-[LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/) · [Portfolio](https://crowley0901.github.io/)
+**Software development · Data automation · IT solutions**  
+Costa Rica · Open to opportunities
 
-I am a technology professional with experience in a regulated medical technology environment, operational reporting and prior software development. My current portfolio focuses on practical business workflows, documented architecture and automated tests.
+[Professional portfolio](https://crowley0901.github.io/) · [LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/)
 
-## Selected projects
-| Project | Problem | Technology | Status |
-| --- | --- | --- | --- |
-| [DataFlow](https://github.com/Crowley0901/DataFlow) | Data quality, cleaning and audit exports | Python, Pandas, Streamlit, Plotly | [10 tests passed](https://github.com/Crowley0901/DataFlow/actions) |
-| [Enterprise Manager](https://github.com/Crowley0901/EnterpriseManager) | Sales and transactional inventory | FastAPI, SQLite, JavaScript | [9 API + 2 browser tests passed](https://github.com/Crowley0901/EnterpriseManager/actions/runs/50920681435) |
-| [SmartDesk](https://github.com/Crowley0901/SmartDesk) | Support triage and knowledge-base retrieval | FastAPI, scikit-learn, SQLite | [11 API/NLP + 2 browser tests passed](https://github.com/Crowley0901/SmartDesk/actions/runs/50920377604) |
+I am a technology professional with experience in a regulated medical technology environment, operational reporting, and prior software development. My portfolio focuses on practical business workflows, data quality, and support operations. I'm currently strengthening my software engineering skills through AI-assisted development, code review, testing, debugging, and deployment.
 
-These are AI-assisted educational portfolio projects. I use them to deepen my understanding of application architecture, data handling, debugging and test-driven development.
+## Featured projects
 
-**34 automated tests passed across three projects**, including desktop and mobile browser checks for Enterprise Manager and SmartDesk. [DataFlow is live](https://dataflow-8vegbzynsmcexdzukkvqr4.streamlit.app). [Enterprise Manager is live](https://enterprisemanager.onrender.com). [SmartDesk is live](https://smartdesk-f25s.onrender.com).
+| Project | What it solves | Explore |
+| --- | --- | --- |
+| **DataFlow** | Profiles and cleans CSV/Excel datasets, flags statistical anomalies, and exports an audit trail. | [Source](https://github.com/Crowley0901/DataFlow) · [Live demo](https://dataflow-8vegbzynsmcexdzukkvqr4.streamlit.app) · [Tests](https://github.com/Crowley0901/DataFlow/actions) |
+| **Enterprise Manager** | Tracks inventory, sales, and stock movements with transactional consistency and duplicate-sale protection. | [Source](https://github.com/Crowley0901/EnterpriseManager) · [Live demo](https://enterprisemanager.onrender.com) · [Tests](https://github.com/Crowley0901/EnterpriseManager/actions) |
+| **SmartDesk** | Classifies support tickets using local NLP, retrieves knowledge-base articles, and records human review decisions. | [Source](https://github.com/Crowley0901/SmartDesk) · [Live demo](https://smartdesk-f25s.onrender.com) · [Tests](https://github.com/Crowley0901/SmartDesk/actions) |
 
-## Technical background
-- Data workflows: advanced Excel, Power Query and Power Pivot
-- Software: Python, JavaScript, Java, PHP, Django, REST APIs, JSON (prior experience and current learning)
-- Current portfolio: FastAPI, SQLite, Streamlit, GitHub Actions, automated testing
-- English: advanced · Spanish: native
+These are educational, AI-assisted projects with fictional demonstration data. The December 2026 development test results recorded **34 passing automated tests** (10 for DataFlow, 9 API + 2 browser for Enterprise Manager, and 11 API/NLP + 2 browser for SmartDesk). See each project's Actions page for its current test results. The free demos may take a moment to wake up.
 
-## Experience
-- Align Technology — CAD Designer, June 2023
-- Casa Bella — Restaurant administration and technology workflows, October 2026
-- Immerso — Interactive 360 experience development, September 2020
-- Kareya — Software development, December 2020
+## Engineering focus
+
+- **Data:** Python, Pandas, Streamlit, Plotly, Excel, Power Query, Power Pivot
+- **Web & APIs:** FastAPI, JavaScript, REST, JSON
+- **Storage:** SQL, SQLite
+- **Quality & delivery:** automated testing, Playwright, Git, GitHub Actions, Docker
+- **Prior software experience:** Java, PHP, Django
+
+I value clear documentation, reproducible workflows, input validation, audit trails, and honest descriptions of demo limitations.
+
+## Professional background
+
+| Organization | Role |
+| --- | --- |
+| Casa Bella | Restaurant administration and technology workflows — October 2026 |
+| Align Technology | CAD Designer — June 2023 |
+| Kareya | Software development — December 2020 |
+| Immerso | Interactive 360 experience development — September 2020 |
+
+Technical Secondary Diploma in Business Informatics · Cisco CCNA coursework, Modules 1 & 2
+
+**Languages:** Spanish (native) · English (advanced) · Portuguese (basic)
