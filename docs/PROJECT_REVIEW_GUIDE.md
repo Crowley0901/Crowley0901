@@ -27,16 +27,17 @@ This guide is for learning, reproducing, and honestly explaining the AI-assisted
 **Follow a record:** load the included sales CSV, apply trim and case transforms, deduplicate, evaluate the data contract, inspect quarantine and warnings, open the HTML summary, verify artifacts, then change one input and compare runs.
 
 **Concepts to explain:**
-- Extract, transform and load; this alpha extracts/transforms and writes local artifacts, not a database destination.
+- Extract, transform and load; alpha.2 extracts and transforms source records, writes local artifacts, and explicitly publishes verified passing runs to a dedicated SQLite destination.
 - Why the order of transforms matters and how lineage survives.
 - Difference between missing values, duplicate rows and duplicate business keys.
 - How error severity differs from warning severity and how a gate controls downstream use.
 - Deterministic logical-source hashes and what a checksum can and cannot prove.
 - Why executable transforms and arbitrary SQL are deliberately unsupported.
+- How transactional destination loading, quality gates, and fingerprint-based replay protection work; why snapshot append is not a business-key upsert.
 
-**Code:** [v2 architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · [Evidence](https://github.com/Crowley0901/DataFlow/actions/runs/51396573963)
+**Code:** [v2 architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · [Evidence](https://github.com/Crowley0901/DataFlow/actions/runs/51399184461)
 
-**Hands-on exercise:** add a row with an invalid calendar date, predict the result before running the pipeline, and verify the new quarantine and rule deltas.
+**Hands-on exercise:** add a row with an invalid calendar date, predict the result before running the pipeline, and verify the new quarantine and rule deltas. Publish a passing run twice to the same target and inspect the record count.
 
 ## SmartDesk v2
 
@@ -52,7 +53,7 @@ This guide is for learning, reproducing, and honestly explaining the AI-assisted
 - Response vs resolution SLA, why downgrades never extend the original deadline, and why escalation detection is not notification delivery.
 - Evaluation limitations: the small, authored bilingual smoke dataset isn't independent production validation; demo actor names are not authentication.
 
-**Code:** [v2 architecture and setup](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2).
+**Code:** [v2 architecture and setup](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2) · [Evidence](https://github.com/Crowley0901/SmartDesk/actions/runs/51398704746).
 
 **Hands-on exercise:** add a test for a response exactly on the SLA deadline versus one second after it, and explain the boundary.
 
