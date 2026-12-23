@@ -21,7 +21,11 @@ These are educational, AI-assisted projects with fictional demonstration data. T
 
 **[Enterprise Manager 2.0 — Operations Platform](https://github.com/Crowley0901/EnterpriseManager/pull/1)** · active alpha development
 
-Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). The first alpha milestone passed **27 API/integration tests and two browser workflows** in [GitHub Actions](https://github.com/Crowley0901/EnterpriseManager/actions/runs/51392259688). [Verified screenshots](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2/docs/screenshots). Deployment review is pending. The original live demo remains available.
+Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). Alpha.2 adds atomic inter-branch transfers, partial returns and cash refunds, retry-safe expenses and versioned migrations. It passed **39 API/integration tests and 3 browser workflows** in [GitHub Actions](https://github.com/Crowley0901/EnterpriseManager/actions/runs/51394764070). [Verified screenshots](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2/docs/screenshots). Deployment review is pending. The original live demo remains available.
+
+**[DataFlow 2.0 — Pipeline Workbench](https://github.com/Crowley0901/DataFlow/pull/1)** · active alpha development
+
+A local, declarative ETL engine with CSV/XLSX/read-only SQLite adapters, typed validation contracts, quarantine, quality gates, checksummed artifacts, run history and offline reports. [Architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · **28 automated tests and a verified sample run** in [GitHub Actions](https://github.com/Crowley0901/DataFlow/actions/runs/51396573963). The original Streamlit demo is unchanged.
 
 ## Engineering focus
 
