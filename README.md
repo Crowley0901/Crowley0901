@@ -5,7 +5,7 @@ Costa Rica · Open to opportunities
 
 [Professional portfolio](https://crowley0901.github.io/) · [LinkedIn](https://www.linkedin.com/in/anthony-solano-b195a522a/)
 
-I am a technology professional with experience in a regulated medical technology environment, operational reporting, and prior software development. My portfolio focuses on practical business workflows, data quality, and support operations. I'm currently strengthening my software engineering skills through AI-assisted development, code review, testing, debugging, and deployment.
+I am a technology professional with experience in a regulated medical technology environment, operational reporting, and prior software development. My portfolio focuses on practical business workflows, data quality, and support operations. I'm currently strengthening my software engineering skills through software development, code review, testing, debugging, and deployment.
 
 ## Featured projects
 
@@ -15,7 +15,7 @@ I am a technology professional with experience in a regulated medical technology
 | **Enterprise Manager** | Tracks inventory, sales, and stock movements with transactional consistency and duplicate-sale protection. | [Source](https://github.com/Crowley0901/EnterpriseManager) · [Live demo](https://enterprisemanager.onrender.com) · [Tests](https://github.com/Crowley0901/EnterpriseManager/actions) |
 | **SmartDesk** | Classifies support tickets using local NLP, retrieves knowledge-base articles, and records human review decisions. | [Source](https://github.com/Crowley0901/SmartDesk) · [Live demo](https://smartdesk-f25s.onrender.com) · [Tests](https://github.com/Crowley0901/SmartDesk/actions) |
 
-These are educational, AI-assisted projects with fictional demonstration data. The December 2026 development test results recorded **34 passing automated tests** (10 for DataFlow, 9 API + 2 browser for Enterprise Manager, and 11 API/NLP + 2 browser for SmartDesk). See each project's Actions page for its current test results. The free demos may take a moment to wake up.
+These are portfolio projects with fictional demonstration data. The December 2026 development test results recorded **34 passing automated tests** (10 for DataFlow, 9 API + 2 browser for Enterprise Manager, and 11 API/NLP + 2 browser for SmartDesk). See each project's Actions page for its current test results. The free demos may take a moment to wake up.
 
 ## Currently building
 
@@ -32,8 +32,6 @@ A local, declarative ETL engine with CSV/XLSX/read-only SQLite adapters, typed v
 Bilingual local support triage, incident state machine, agent handoffs, SLA deadlines and read-time escalation, optimistic concurrency and auditable human decisions. [Architecture and local setup](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2) · **23 API/NLP tests and 2 browser workflows** passed in [GitHub Actions](https://github.com/Crowley0901/SmartDesk/actions/runs/51398704746). [Verified interface screenshots](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2/docs/screenshots). This local alpha requires real authentication before public deployment.
 
 The current v2 milestones have **104 passing automated tests** across these three separate verified runs (42 + 37 + 25). They remain development branches; the v1 demos above are still the publicly deployed versions.
-
-[Technical project review and hands-on learning guide](docs/PROJECT_REVIEW_GUIDE.md)
 
 ## Engineering focus
 
