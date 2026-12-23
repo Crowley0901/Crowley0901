@@ -17,6 +17,12 @@ I am a technology professional with experience in a regulated medical technology
 
 These are educational, AI-assisted projects with fictional demonstration data. The December 2026 development test results recorded **34 passing automated tests** (10 for DataFlow, 9 API + 2 browser for Enterprise Manager, and 11 API/NLP + 2 browser for SmartDesk). See each project's Actions page for its current test results. The free demos may take a moment to wake up.
 
+## Currently building
+
+**[Enterprise Manager 2.0 — Operations Platform](https://github.com/Crowley0901/EnterpriseManager/pull/1)** · active alpha development
+
+Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). The first alpha milestone passed 27 API/integration tests locally; browser CI and deployment review are pending. The original live demo remains available.
+
 ## Engineering focus
 
 - **Data:** Python, Pandas, Streamlit, Plotly, Excel, Power Query, Power Pivot
