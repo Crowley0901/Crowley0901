@@ -21,7 +21,7 @@ These are educational, AI-assisted projects with fictional demonstration data. T
 
 **[Enterprise Manager 2.0 — Operations Platform](https://github.com/Crowley0901/EnterpriseManager/pull/1)** · active alpha development
 
-Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). The first alpha milestone passed 27 API/integration tests locally; browser CI and deployment review are pending. The original live demo remains available.
+Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). The first alpha milestone passed **27 API/integration tests and two browser workflows** in [GitHub Actions](https://github.com/Crowley0901/EnterpriseManager/actions/runs/51392259688). [Verified screenshots](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2/docs/screenshots). Deployment review is pending. The original live demo remains available.
 
 ## Engineering focus
 
