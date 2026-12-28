@@ -17,27 +17,23 @@ I am a technology professional with experience in a regulated medical technology
 
 These are portfolio projects with fictional demonstration data. The December 2026 development test results recorded **34 passing automated tests** (10 for DataFlow, 9 API + 2 browser for Enterprise Manager, and 11 API/NLP + 2 browser for SmartDesk). See each project's Actions page for its current test results. The free demos may take a moment to wake up.
 
-## Currently building
+## Currently building — verified v2 milestones
 
-**[Enterprise Manager 2.0 — Operations Platform](https://github.com/Crowley0901/EnterpriseManager/pull/1)** · active alpha development
+These development branches extend the public demos into more complete local systems. Each is documented, tested and available for source review. The public links above still point to v1.
 
-Expanding the original inventory demo into a branch-aware operations system: authenticated users and permissions, multi-line sales and supplier receipts, cash shift reconciliation, and audit history. [Architecture and local setup](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2). Alpha.2 adds atomic inter-branch transfers, partial returns and cash refunds, retry-safe expenses and versioned migrations. It passed **39 API/integration tests and 3 browser workflows** in [GitHub Actions](https://github.com/Crowley0901/EnterpriseManager/actions/runs/51394764070). [Verified screenshots](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2/docs/screenshots). Alpha.3 adds daily net-sales reporting, return-only dates and branch-scoped CSV export. **44 API/integration tests and 4 browser workflows** passed in [GitHub Actions](https://github.com/Crowley0901/EnterpriseManager/actions/runs/51722236187). The original live demo remains available.
+| Project | Current milestone | Verified checks | Explore |
+| --- | --- | --- | --- |
+| **Enterprise Manager 2.0 · alpha.4** | Branch-scoped POS, inventory, purchasing, returns, cash reconciliation, authenticated roles, reporting and CSV export. Optional PostgreSQL 16 with transaction-scoped write serialization and consistent report snapshots. | 46 SQLite tests + 4 Chromium workflows; 44 operation tests also pass on PostgreSQL. | [Source & architecture](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2) · [Screenshots](https://github.com/Crowley0901/EnterpriseManager/tree/v2/operations-platform/v2/docs/screenshots) · [CI](https://github.com/Crowley0901/EnterpriseManager/actions/runs/52395555061) |
+| **DataFlow 2.0 · alpha.4** | Declarative ETL, typed contracts, quality gates, verified run history, transactional SQLite publication, durable schedules and a local browser workbench for execution and comparison. | 51 engine + 9 workbench/API + 2 Chromium workflows. | [Source & architecture](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · [Screenshots](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2/docs/screenshots) · [CI](https://github.com/Crowley0901/DataFlow/actions/runs/52397718766) |
+| **SmartDesk 2.0 · alpha.3** | Bilingual support triage, controlled incident lifecycle, persistent SLA escalation, revocable authenticated sessions, admin/agent/viewer roles and team-scoped authorization. | 43 API/service/NLP + 4 Chromium workflows. | [Source & architecture](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2) · [Screenshots](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2/docs/screenshots) · [CI](https://github.com/Crowley0901/SmartDesk/actions/runs/52397466859) |
 
-**[DataFlow 2.0 — Pipeline Workbench](https://github.com/Crowley0901/DataFlow/pull/1)** · active alpha development
-
-A local, declarative ETL engine with CSV/XLSX/read-only SQLite adapters, typed validation contracts, quarantine, quality gates, checksummed artifacts, run history and offline reports. [Architecture and setup](https://github.com/Crowley0901/DataFlow/tree/v2/pipeline-workbench/v2) · Alpha.2 adds a transactional, quality-gated SQLite destination with replay protection. Alpha.3 adds durable named interval schedules, atomic claims, bounded retries and quality drift review. **50 automated tests plus scheduling/publication smoke checks** passed in [GitHub Actions](https://github.com/Crowley0901/DataFlow/actions/runs/51721585446). The original Streamlit demo is unchanged.
-
-**[SmartDesk 2.0 — Service Operations](https://github.com/Crowley0901/SmartDesk/pull/1)** · active alpha development
-
-Bilingual local support triage, incident state machine, agent handoffs, SLA deadlines and read-time escalation, optimistic concurrency and auditable human decisions. [Architecture and local setup](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2) · Alpha.2 adds a persistent SLA escalation inbox, local transactional delivery, read acknowledgments and paginated history. **34 API/service/NLP tests and 3 browser workflows** passed in [GitHub Actions](https://github.com/Crowley0901/SmartDesk/actions/runs/51721943125). [Verified interface screenshots](https://github.com/Crowley0901/SmartDesk/tree/v2/service-operations/v2/docs/screenshots). This local alpha requires real authentication before public deployment.
-
-The current v2 milestones have **135 passing automated tests and browser workflows** across three verified runs (48 + 50 + 37). They remain development branches; the v1 demos above are still the publicly deployed versions.
+**159 passing automated tests and browser workflows** across the three v2 milestones (50 + 62 + 47), plus 44 repeated operation tests on PostgreSQL. Results refer to the linked GitHub Actions runs, not to production deployments. All examples use fictional data. The alpha documentation describes current limitations, including local-only operation, database migration boundaries and the absence of production deployment verification.
 
 ## Engineering focus
 
 - **Data:** Python, Pandas, Streamlit, Plotly, Excel, Power Query, Power Pivot
 - **Web & APIs:** FastAPI, JavaScript, REST, JSON
-- **Storage:** SQL, SQLite
+- **Storage:** SQL, SQLite, PostgreSQL 16 (portfolio project)
 - **Quality & delivery:** automated testing, Playwright, Git, GitHub Actions, Docker
 - **Prior software experience:** Java, PHP, Django
 
